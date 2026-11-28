@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>One is not born, but rather becomes, a woman. — Simone de Beauvoir</title>
-      <link>https://plato.stanford.edu/entries/beauvoir/</link>
-      <description>Translation. Simone de Beauvoir, The Second Sex (1949), vol. II. Translation: H. M. Parshley (1953); short quotation</description>
+      <title>Si Aristóteles hubiera guisado, mucho más hubiera escrito. — Sor Juana Inés de la Cruz</title>
+      <link>https://www.columbia.edu/cu/spanish/courses/spanish3349/07crisisimperio/sorjuanarespuesta.html</link>
+      <description>Quotation. Sor Juana Inés de la Cruz, Respuesta a sor Filotea de la Cruz (1691)</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-11-27-phil-0013</guid>
-      <pubDate>Fri, 27 Nov 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-11-28-phil-0014</guid>
+      <pubDate>Sat, 28 Nov 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Can you be wrong about whether you are in pain?</title>
+      <title>Is a perfect forgery worth less than the original? If so, what are you paying for?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-11-27-refl-0013</guid>
-      <pubDate>Fri, 27 Nov 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-11-28-refl-0014</guid>
+      <pubDate>Sat, 28 Nov 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Pando, a single aspen in Utah, has about 47,000 trunks sharing one root system.</title>
-      <link>https://www.sciencealert.com/the-worlds-largest-organism-is-slowly-being-eaten</link>
-      <description>Source: https://www.sciencealert.com/the-worlds-largest-organism-is-slowly-being-eaten</description>
+      <title>Helium was found on the Sun in 1868, nearly three decades before it was found on Earth.</title>
+      <link>https://www.rsc.org/periodic-table/element/2/helium</link>
+      <description>Source: https://www.rsc.org/periodic-table/element/2/helium</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-11-27-fact-0013</guid>
-      <pubDate>Fri, 27 Nov 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-11-28-fact-0014</guid>
+      <pubDate>Sat, 28 Nov 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
