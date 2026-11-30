@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Spinoza argued we feel free because we know our desires, but not the causes behind them.</title>
-      <link>https://plato.stanford.edu/entries/spinoza/</link>
-      <description>Summary. Baruch Spinoza, Ethics (1677), Part I Appendix; Part II, Prop. 35 Scholium. Translation: Original summary</description>
+      <title>All that we are is the result of what we have thought. — The Dhammapada</title>
+      <link>https://www.gutenberg.org/ebooks/2017</link>
+      <description>Translation. The Dhammapada (Buddhist scripture), Dhammapada, verse 1. Translation: F. Max Müller (1881, public domain)</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-11-29-phil-0015</guid>
-      <pubDate>Sun, 29 Nov 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-11-30-phil-0016</guid>
+      <pubDate>Mon, 30 Nov 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Do you own your attention, or does whatever is loudest own it?</title>
+      <title>If everyone forgave everything, would justice still mean anything?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-11-29-refl-0015</guid>
-      <pubDate>Sun, 29 Nov 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-11-30-refl-0016</guid>
+      <pubDate>Mon, 30 Nov 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>The Anglo-Zanzibar War of 1896, often called the shortest in history, lasted under an hour.</title>
-      <link>https://en.wikipedia.org/wiki/Anglo-Zanzibar_War</link>
-      <description>Source: https://en.wikipedia.org/wiki/Anglo-Zanzibar_War</description>
+      <title>Sharks were swimming in the oceans tens of millions of years before the first trees grew.</title>
+      <link>https://www.livescience.com/secret-to-sharks-success-evolution</link>
+      <description>Source: https://www.livescience.com/secret-to-sharks-success-evolution</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-11-29-fact-0015</guid>
-      <pubDate>Sun, 29 Nov 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-11-30-fact-0016</guid>
+      <pubDate>Mon, 30 Nov 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
