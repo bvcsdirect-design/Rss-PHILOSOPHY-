@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>All that we are is the result of what we have thought. — The Dhammapada</title>
-      <link>https://www.gutenberg.org/ebooks/2017</link>
-      <description>Translation. The Dhammapada (Buddhist scripture), Dhammapada, verse 1. Translation: F. Max Müller (1881, public domain)</description>
+      <title>Arendt argued that terrible evil can be done by ordinary people who simply stop thinking.</title>
+      <link>https://plato.stanford.edu/entries/arendt/</link>
+      <description>Summary. Hannah Arendt, Eichmann in Jerusalem (1963) — 'the banality of evil'. Translation: Original summary</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-11-30-phil-0016</guid>
-      <pubDate>Mon, 30 Nov 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-01-phil-0017</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>If everyone forgave everything, would justice still mean anything?</title>
+      <title>Si nadie te recordara, ¿tu vida habría importado menos?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-11-30-refl-0016</guid>
-      <pubDate>Mon, 30 Nov 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-01-refl-0017</guid>
+      <pubDate>Tue, 01 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Sharks were swimming in the oceans tens of millions of years before the first trees grew.</title>
-      <link>https://www.livescience.com/secret-to-sharks-success-evolution</link>
-      <description>Source: https://www.livescience.com/secret-to-sharks-success-evolution</description>
+      <title>El cerebro pesa cerca del 2% del cuerpo, pero consume alrededor del 20% de su energía.</title>
+      <link>https://www.pnas.org/doi/10.1073/pnas.172399499</link>
+      <description>Source: https://www.pnas.org/doi/10.1073/pnas.172399499</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-11-30-fact-0016</guid>
-      <pubDate>Mon, 30 Nov 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-01-fact-0017</guid>
+      <pubDate>Tue, 01 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
