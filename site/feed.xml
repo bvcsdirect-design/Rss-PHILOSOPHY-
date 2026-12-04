@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Kierkegaard noted that life is understood backwards, but must be lived forwards.</title>
-      <link>https://plato.stanford.edu/entries/kierkegaard/</link>
-      <description>Summary. Søren Kierkegaard, Journals, 1843 (Papirer IV A 164). Translation: Original summary</description>
+      <title>Nāgārjuna taught that nothing exists by itself; everything arises from something else.</title>
+      <link>https://plato.stanford.edu/entries/nagarjuna/</link>
+      <description>Summary. Nāgārjuna, Mūlamadhyamakakārikā (c. 2nd century). Translation: Original summary of dependent origination and emptiness</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-03-phil-0019</guid>
-      <pubDate>Thu, 03 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-04-phil-0020</guid>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>If animals could tell us what they think of us, would you want to hear it?</title>
+      <title>When you lose an argument, how often do you lose the belief too?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-03-refl-0019</guid>
-      <pubDate>Thu, 03 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-04-refl-0020</guid>
+      <pubDate>Fri, 04 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Researchers got about 1 in 4 people to “remember” a childhood event that never happened.</title>
-      <link>https://wellcomecollection.org/articles/XQze2hIAAGYP8ckl</link>
-      <description>Source: https://wellcomecollection.org/articles/XQze2hIAAGYP8ckl</description>
+      <title>The rock at the top of Mount Everest is limestone that formed on an ancient seafloor.</title>
+      <link>https://montana.edu/everest/facts/summit-limestone.html</link>
+      <description>Source: https://montana.edu/everest/facts/summit-limestone.html</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-03-fact-0019</guid>
-      <pubDate>Thu, 03 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-04-fact-0020</guid>
+      <pubDate>Fri, 04 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
