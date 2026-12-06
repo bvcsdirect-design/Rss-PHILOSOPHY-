@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The life which is unexamined is not worth living. — Socrates</title>
-      <link>https://www.gutenberg.org/ebooks/1656</link>
-      <description>Translation. Socrates (via Plato), Plato, Apology 38a. Translation: Benjamin Jowett (1871, public domain)</description>
+      <title>Toda la vida es sueño, y los sueños, sueños son. — Calderón de la Barca</title>
+      <link>https://es.wikipedia.org/wiki/La_vida_es_sue%C3%B1o</link>
+      <description>Quotation. Pedro Calderón de la Barca, La vida es sueño (1635), Jornada II</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-05-phil-0021</guid>
-      <pubDate>Sat, 05 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-06-phil-0022</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Is it fair to judge people of the past by the morals of the present?</title>
+      <title>What would you still do if no one could ever see the results?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-05-refl-0021</guid>
-      <pubDate>Sat, 05 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-06-refl-0022</guid>
+      <pubDate>Sun, 06 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>0.999… repeating forever is exactly equal to 1, not just very close to it.</title>
-      <link>https://en.wikipedia.org/wiki/0.999...</link>
-      <description>Source: https://en.wikipedia.org/wiki/0.999...</description>
+      <title>Roman harbor concrete gets stronger in seawater, as new minerals crystallize inside it.</title>
+      <link>https://en.wikipedia.org/wiki/Roman_concrete</link>
+      <description>Source: https://en.wikipedia.org/wiki/Roman_concrete</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-05-fact-0021</guid>
-      <pubDate>Sat, 05 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-06-fact-0022</guid>
+      <pubDate>Sun, 06 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
