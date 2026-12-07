@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Toda la vida es sueño, y los sueños, sueños son. — Calderón de la Barca</title>
-      <link>https://es.wikipedia.org/wiki/La_vida_es_sue%C3%B1o</link>
-      <description>Quotation. Pedro Calderón de la Barca, La vida es sueño (1635), Jornada II</description>
+      <title>Confucius said real knowledge is knowing what you know and admitting what you don't.</title>
+      <link>https://ctext.org/analects/wei-zheng</link>
+      <description>Summary. Confucius, Analects 2.17. Translation: Original summary</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-06-phil-0022</guid>
-      <pubDate>Sun, 06 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-07-phil-0023</guid>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>What would you still do if no one could ever see the results?</title>
+      <title>Can a society be free if no one in it disagrees?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-06-refl-0022</guid>
-      <pubDate>Sun, 06 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-07-refl-0023</guid>
+      <pubDate>Mon, 07 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Roman harbor concrete gets stronger in seawater, as new minerals crystallize inside it.</title>
-      <link>https://en.wikipedia.org/wiki/Roman_concrete</link>
-      <description>Source: https://en.wikipedia.org/wiki/Roman_concrete</description>
+      <title>Tardigrades survived ten days exposed to the vacuum of space, then reproduced back on Earth.</title>
+      <link>https://www.sciencedaily.com/releases/2008/09/080908135906.htm</link>
+      <description>Source: https://www.sciencedaily.com/releases/2008/09/080908135906.htm</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-06-fact-0022</guid>
-      <pubDate>Sun, 06 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-07-fact-0023</guid>
+      <pubDate>Mon, 07 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
