@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Confucius said real knowledge is knowing what you know and admitting what you don't.</title>
-      <link>https://ctext.org/analects/wei-zheng</link>
-      <description>Summary. Confucius, Analects 2.17. Translation: Original summary</description>
+      <title>Schopenhauer saw human life swinging like a pendulum between pain and boredom.</title>
+      <link>https://plato.stanford.edu/entries/schopenhauer/</link>
+      <description>Summary. Arthur Schopenhauer, The World as Will and Representation (1818), §57. Translation: Original summary</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-07-phil-0023</guid>
-      <pubDate>Mon, 07 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-08-phil-0024</guid>
+      <pubDate>Tue, 08 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Can a society be free if no one in it disagrees?</title>
+      <title>Is boredom a problem to solve, or a signal worth listening to?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-07-refl-0023</guid>
-      <pubDate>Mon, 07 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-08-refl-0024</guid>
+      <pubDate>Tue, 08 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Tardigrades survived ten days exposed to the vacuum of space, then reproduced back on Earth.</title>
-      <link>https://www.sciencedaily.com/releases/2008/09/080908135906.htm</link>
-      <description>Source: https://www.sciencedaily.com/releases/2008/09/080908135906.htm</description>
+      <title>About 70 million years ago, a day on Earth lasted roughly 23.5 hours.</title>
+      <link>https://www.sciencedaily.com/releases/2020/03/200309135410.htm</link>
+      <description>Source: https://www.sciencedaily.com/releases/2020/03/200309135410.htm</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-07-fact-0023</guid>
-      <pubDate>Mon, 07 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-08-fact-0024</guid>
+      <pubDate>Tue, 08 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
