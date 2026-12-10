@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Schopenhauer saw human life swinging like a pendulum between pain and boredom.</title>
-      <link>https://plato.stanford.edu/entries/schopenhauer/</link>
-      <description>Summary. Arthur Schopenhauer, The World as Will and Representation (1818), §57. Translation: Original summary</description>
+      <title>All men by nature desire to know. — Aristotle</title>
+      <link>https://classics.mit.edu/Aristotle/metaphysics.1.i.html</link>
+      <description>Translation. Aristotle, Metaphysics I.1, 980a. Translation: W. D. Ross (1908)</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-08-phil-0024</guid>
-      <pubDate>Tue, 08 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-09-phil-0025</guid>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Is boredom a problem to solve, or a signal worth listening to?</title>
+      <title>Does a tree falling in an empty forest make a sound, or only a vibration?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-08-refl-0024</guid>
-      <pubDate>Tue, 08 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-09-refl-0025</guid>
+      <pubDate>Wed, 09 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>About 70 million years ago, a day on Earth lasted roughly 23.5 hours.</title>
-      <link>https://www.sciencedaily.com/releases/2020/03/200309135410.htm</link>
-      <description>Source: https://www.sciencedaily.com/releases/2020/03/200309135410.htm</description>
+      <title>Placebos can still ease some symptoms even when patients are told they're taking a placebo.</title>
+      <link>https://www.sciencedaily.com/releases/2021/03/210330121205.htm</link>
+      <description>Source: https://www.sciencedaily.com/releases/2021/03/210330121205.htm</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-08-fact-0024</guid>
-      <pubDate>Tue, 08 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-09-fact-0025</guid>
+      <pubDate>Wed, 09 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
