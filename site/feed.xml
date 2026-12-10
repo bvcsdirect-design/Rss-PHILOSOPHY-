@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>All men by nature desire to know. — Aristotle</title>
-      <link>https://classics.mit.edu/Aristotle/metaphysics.1.i.html</link>
-      <description>Translation. Aristotle, Metaphysics I.1, 980a. Translation: W. D. Ross (1908)</description>
+      <title>Ibn Rushd argued that truth cannot contradict truth, so reason and faith must agree.</title>
+      <link>https://plato.stanford.edu/entries/ibn-rushd/</link>
+      <description>Summary. Ibn Rushd (Averroes), Decisive Treatise (c. 1179). Translation: Original summary</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-09-phil-0025</guid>
-      <pubDate>Wed, 09 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-10-phil-0026</guid>
+      <pubDate>Thu, 10 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Does a tree falling in an empty forest make a sound, or only a vibration?</title>
+      <title>¿Qué creencia tuya defenderías aunque nadie más la compartiera?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-09-refl-0025</guid>
-      <pubDate>Wed, 09 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-10-refl-0026</guid>
+      <pubDate>Thu, 10 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Placebos can still ease some symptoms even when patients are told they're taking a placebo.</title>
-      <link>https://www.sciencedaily.com/releases/2021/03/210330121205.htm</link>
-      <description>Source: https://www.sciencedaily.com/releases/2021/03/210330121205.htm</description>
+      <title>Botanically, bananas are berries, but strawberries are not.</title>
+      <link>https://en.wikipedia.org/wiki/Berry_(botany)</link>
+      <description>Source: https://en.wikipedia.org/wiki/Berry_(botany)</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-09-fact-0025</guid>
-      <pubDate>Wed, 09 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-10-fact-0026</guid>
+      <pubDate>Thu, 10 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
