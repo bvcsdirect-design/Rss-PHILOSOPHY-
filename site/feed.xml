@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Ibn Rushd argued that truth cannot contradict truth, so reason and faith must agree.</title>
-      <link>https://plato.stanford.edu/entries/ibn-rushd/</link>
-      <description>Summary. Ibn Rushd (Averroes), Decisive Treatise (c. 1179). Translation: Original summary</description>
+      <title>The universe is transformation: life is opinion. — Marcus Aurelius</title>
+      <link>https://www.gutenberg.org/ebooks/6920</link>
+      <description>Translation. Marcus Aurelius, Meditations IV.3. Translation: George Long (1862, public domain)</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-10-phil-0026</guid>
-      <pubDate>Thu, 10 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-11-phil-0027</guid>
+      <pubDate>Fri, 11 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>¿Qué creencia tuya defenderías aunque nadie más la compartiera?</title>
+      <title>If every choice could be undone, would any choice really matter?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-10-refl-0026</guid>
-      <pubDate>Thu, 10 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-11-refl-0027</guid>
+      <pubDate>Fri, 11 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Botanically, bananas are berries, but strawberries are not.</title>
-      <link>https://en.wikipedia.org/wiki/Berry_(botany)</link>
-      <description>Source: https://en.wikipedia.org/wiki/Berry_(botany)</description>
+      <title>Crows remember the faces of people who threatened them, and teach other crows to scold them.</title>
+      <link>https://www.nbcnews.com/news/amp/wbna43570637</link>
+      <description>Source: https://www.nbcnews.com/news/amp/wbna43570637</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-10-fact-0026</guid>
-      <pubDate>Thu, 10 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-11-fact-0027</guid>
+      <pubDate>Fri, 11 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
