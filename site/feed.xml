@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The universe is transformation: life is opinion. — Marcus Aurelius</title>
-      <link>https://www.gutenberg.org/ebooks/6920</link>
-      <description>Translation. Marcus Aurelius, Meditations IV.3. Translation: George Long (1862, public domain)</description>
+      <title>Montaigne held that every person carries the whole form of the human condition.</title>
+      <link>https://plato.stanford.edu/entries/montaigne/</link>
+      <description>Summary. Michel de Montaigne, Essays III.2, 'Of Repentance' (1580–88). Translation: Original summary</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-11-phil-0027</guid>
-      <pubDate>Fri, 11 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-12-phil-0028</guid>
+      <pubDate>Sat, 12 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>If every choice could be undone, would any choice really matter?</title>
+      <title>Which do you trust more: what you remember, or what you wrote down at the time?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-11-refl-0027</guid>
-      <pubDate>Fri, 11 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-12-refl-0028</guid>
+      <pubDate>Sat, 12 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Crows remember the faces of people who threatened them, and teach other crows to scold them.</title>
-      <link>https://www.nbcnews.com/news/amp/wbna43570637</link>
-      <description>Source: https://www.nbcnews.com/news/amp/wbna43570637</description>
+      <title>At one exact temperature and pressure, water can exist as ice, liquid, and vapor at once.</title>
+      <link>https://en.wikipedia.org/wiki/Triple_point</link>
+      <description>Source: https://en.wikipedia.org/wiki/Triple_point</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-11-fact-0027</guid>
-      <pubDate>Fri, 11 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-12-fact-0028</guid>
+      <pubDate>Sat, 12 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
