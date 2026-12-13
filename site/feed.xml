@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Montaigne held that every person carries the whole form of the human condition.</title>
-      <link>https://plato.stanford.edu/entries/montaigne/</link>
-      <description>Summary. Michel de Montaigne, Essays III.2, 'Of Repentance' (1580–88). Translation: Original summary</description>
+      <title>Epicurus argued we need not fear death: when it comes, we are no longer there to suffer it.</title>
+      <link>https://plato.stanford.edu/entries/epicurus/</link>
+      <description>Summary. Epicurus, Letter to Menoeceus. Translation: Original summary</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-12-phil-0028</guid>
-      <pubDate>Sat, 12 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-13-phil-0029</guid>
+      <pubDate>Sun, 13 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Which do you trust more: what you remember, or what you wrote down at the time?</title>
+      <title>If you could know exactly how every stranger saw you, would you want to?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-12-refl-0028</guid>
-      <pubDate>Sat, 12 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-13-refl-0029</guid>
+      <pubDate>Sun, 13 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>At one exact temperature and pressure, water can exist as ice, liquid, and vapor at once.</title>
-      <link>https://en.wikipedia.org/wiki/Triple_point</link>
-      <description>Source: https://en.wikipedia.org/wiki/Triple_point</description>
+      <title>Scientists estimate about half of Earth's oxygen is produced in the ocean, mostly by plankton.</title>
+      <link>https://oceanservice.noaa.gov/facts/ocean-oxygen.html</link>
+      <description>Source: https://oceanservice.noaa.gov/facts/ocean-oxygen.html</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-12-fact-0028</guid>
-      <pubDate>Sat, 12 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-13-fact-0029</guid>
+      <pubDate>Sun, 13 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
