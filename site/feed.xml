@@ -5,32 +5,32 @@
     <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
     <description>One philosophical idea, one question, and one verified fact, refreshed daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:00:00 -0600</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/bvcsdirect-design/Rss-PHILOSOPHY-/main/site/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Epicurus argued we need not fear death: when it comes, we are no longer there to suffer it.</title>
-      <link>https://plato.stanford.edu/entries/epicurus/</link>
-      <description>Summary. Epicurus, Letter to Menoeceus. Translation: Original summary</description>
+      <title>Whereof one cannot speak, thereof one must be silent. — Wittgenstein</title>
+      <link>https://www.gutenberg.org/ebooks/5740</link>
+      <description>Translation. Ludwig Wittgenstein, Tractatus Logico-Philosophicus (1921), prop. 7. Translation: C. K. Ogden (1922)</description>
       <category>philosophy</category>
-      <guid isPermaLink="false">2026-12-13-phil-0029</guid>
-      <pubDate>Sun, 13 Dec 2026 04:00:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-14-phil-0030</guid>
+      <pubDate>Mon, 14 Dec 2026 04:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>If you could know exactly how every stranger saw you, would you want to?</title>
+      <title>If you could ask the universe one yes-or-no question, what would you ask?</title>
       <link>https://github.com/bvcsdirect-design/Rss-PHILOSOPHY-/</link>
       <description>An original question for reflection.</description>
       <category>reflection</category>
-      <guid isPermaLink="false">2026-12-13-refl-0029</guid>
-      <pubDate>Sun, 13 Dec 2026 03:59:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-14-refl-0030</guid>
+      <pubDate>Mon, 14 Dec 2026 03:59:00 -0600</pubDate>
     </item>
     <item>
-      <title>Scientists estimate about half of Earth's oxygen is produced in the ocean, mostly by plankton.</title>
-      <link>https://oceanservice.noaa.gov/facts/ocean-oxygen.html</link>
-      <description>Source: https://oceanservice.noaa.gov/facts/ocean-oxygen.html</description>
+      <title>There are estimated to be more possible chess games than atoms in the observable universe.</title>
+      <link>https://en.wikipedia.org/wiki/Shannon_number</link>
+      <description>Source: https://en.wikipedia.org/wiki/Shannon_number</description>
       <category>fact</category>
-      <guid isPermaLink="false">2026-12-13-fact-0029</guid>
-      <pubDate>Sun, 13 Dec 2026 03:58:00 -0600</pubDate>
+      <guid isPermaLink="false">2026-12-14-fact-0030</guid>
+      <pubDate>Mon, 14 Dec 2026 03:58:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
