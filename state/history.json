@@ -274,5 +274,11 @@
     "philosophy": "phil-0016",
     "reflection": "refl-0016",
     "fact": "fact-0016"
+  },
+  {
+    "date": "2026-12-31",
+    "philosophy": "phil-0017",
+    "reflection": "refl-0017",
+    "fact": "fact-0017"
   }
 ]
